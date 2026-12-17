@@ -1,0 +1,31 @@
+next routes:
+
+/delete post 
+/delete comment
+/unlike
+/delete my account
+
+RBAC:
+
+//delete any user account
+
+
+//pagination
+
+//feed                   
+//see comments //onpost by date-------fill this
+//see replies //on comments by dates-----this too
+//see my posts //by dates----
+//see likers //onpost------
+//see following followers by users data------
+
+
+//follow : follow request unfollow
+// hide profile 
+
+//message with followers , all concepts one by one parallely 
+
+//notifications 
+
+
+
